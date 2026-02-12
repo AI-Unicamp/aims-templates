@@ -1,0 +1,224 @@
+\input{preamble}
+
+
+
+
+
+
+
+
+\begin{document}
+\include{titlepage}
+
+% Folha de rosto (estilo FAPESP)
+\begin{titlepage}
+    \thispagestyle{empty}
+    \vspace*{\fill}
+    \begin{onehalfspacing}
+
+    \begin{center}
+        \begin{tabularx}{0.9\linewidth}{@{} l X @{}}
+            \multicolumn{2}{c}{\color{feecNavy}\Large\bfseries Informações de Projeto} \\
+            \multicolumn{2}{c}{\vspace{0.5cm}} \\
+
+            % Projeto
+            \textbf{Título do Projeto:} & Titulo do Projeto \\
+            \addlinespace[0.5em]
+
+            \textbf{Edital/Chamada:} & Edital/Chamada e Agencia \\
+            % ex: FAPESP Iniciacao Cientifica (Fluxo Continuo)
+            % ex: PIBIC CNPq Quota 2025/2026
+            % ex: FAEPEX PIND 03/2024
+            \addlinespace[0.5em]
+
+            \textbf{N° Processo:} & XXXX/XX \\
+            % ex: 25005/23
+            \addlinespace[0.5em]
+
+            % Vigencia e periodo
+            \textbf{Vigência Proposta:} & Mes/YYYY a Mes/YYYY (XX meses) \\
+            % ex: Abril/2026 a Marco/2027 (12 meses)
+            \addlinespace[0.5em]
+
+            \textbf{Instituição Sede:} & Universidade Estadual de Campinas (UNICAMP) \\
+            \addlinespace[0.5em]
+
+            % Bolsista
+            \textbf{Aluna Beneficiária:} & \parbox[t]{\linewidth}{%
+                Rita Lee\\
+                Graduanda em Engenharia de Computação\\
+                \url{rita.lee@dac.unicamp.br}\\
+                RA 123456} \\
+                \addlinespace[0.5em]
+
+            % Pesquisador responsavel (manter preenchido)
+            \textbf{Pesq. Responsável:} & \parbox[t]{\linewidth}{%
+                Profa. Dra. Paula Dornhofer Paro Costa\\
+                Depto. de Eng. de Computação e Automação (DCA)\\
+                Faculdade de Eng. Elétrica e de Computação (FEEC)\\
+                \url{paulad@unicamp.br}\\
+                Matrícula 309352}\\
+            \addlinespace[0.5em]
+
+            % Coorientador (opcional)
+            \textbf{Pesq. Coorientador(a):} & \parbox[t]{\linewidth}{%
+                Nome do(a) Coorientador(a)\\
+                Departamento (sigla)\\
+                Unidade (sigla)\\
+                \url{coorientador@unicamp.br}}\\
+            % se nao houver coorientacao, comente as 3 linhas acima
+            \addlinespace[0.5em]
+
+            \textbf{Período do Relatório:} & DD/MM/YYYY a DD/MM/YYYY \\
+            % ex: 28/07/2023 a 27/07/2025
+        \end{tabularx}
+
+        \vspace{5cm}
+    \end{center}
+
+    \end{onehalfspacing}
+    \vspace*{\fill}
+\end{titlepage}
+
+
+
+% ===================================================================
+%                       ESTRUTURA DO DOCUMENTO
+% ===================================================================
+
+\pagestyle{fancy}
+
+\tableofcontents
+
+\newpage
+\begin{abstract}
+
+Este relatório apresenta as atividades desenvolvidas no âmbito do projeto de Iniciação Científica intitulado ``Título do Projeto'', vinculado ao programa Edital/Chamada e Agência. O documento descreve os objetivos da pesquisa, as atividades executadas no período considerado e os resultados obtidos até o momento. No caso de relatório parcial, são apresentados os avanços alcançados, a execução das etapas previstas no plano de trabalho e eventuais ajustes metodológicos realizados. No caso de relatório final, o documento consolida os resultados obtidos ao longo de toda a vigência do projeto, avaliando o cumprimento dos objetivos propostos e as contribuições científicas decorrentes. O relatório busca evidenciar a evolução técnica e científica do(a) aluno(a), sua inserção nas atividades de pesquisa e sua participação em ações formativas e eventos acadêmicos associados ao projeto.
+
+\end{abstract}
+
+\newpage
+
+\section{Introdução e Justificativa}
+\label{sec:intro}
+
+Esta seção deve contextualizar o tema do projeto, apresentando o problema investigado, sua relevância científica, tecnológica ou social e o estado da arte relacionado. Recomenda-se situar o trabalho dentro da linha de pesquisa do orientador e da literatura da área.
+
+Uma introdução bem estruturada deve apresentar o contexto geral, delimitar o problema específico e indicar claramente a contribuição pretendida, conforme orientações clássicas de redação científica \cite{day2012scientific,alley2018craft}.
+
+A introdução deve deixar claro:
+\begin{itemize}
+    \item qual é o problema de pesquisa;
+    \item por que ele é relevante;
+    \item quais lacunas motivam o projeto;
+    \item como o trabalho se insere no contexto acadêmico mais amplo.
+\end{itemize}
+
+\section{Objetivos}
+\label{sec:objetivos}
+
+Apresentar o objetivo geral e os objetivos específicos do projeto, conforme definidos na proposta aprovada.
+
+Os objetivos devem ser formulados de maneira clara, específica e mensurável, evitando ambiguidades ou generalizações excessivas \cite{alley2018craft}. A coerência entre objetivos e resultados é um dos critérios centrais de avaliação em relatórios científicos \cite{day2012scientific}.
+
+Caso tenham ocorrido ajustes de escopo ao longo da execução, eles devem ser mencionados e posteriormente discutidos na seção de execução do plano de trabalho.
+
+\section{Atividades Desenvolvidas}
+\label{sec:atividades}
+
+Descrever as atividades efetivamente realizadas no período considerado, tais como:
+
+\begin{itemize}
+    \item revisão bibliográfica;
+    \item estudos teóricos;
+    \item desenvolvimento metodológico;
+    \item implementação computacional;
+    \item coleta e análise de dados;
+    \item reuniões técnicas e grupos de estudo.
+\end{itemize}
+
+A descrição deve ser objetiva e organizada cronologicamente ou por etapas do projeto, mantendo clareza e precisão na exposição \cite{alley2018craft}.
+
+No relatório parcial, indicar claramente quais etapas previstas já foram concluídas e quais estão em andamento.
+
+No relatório final, apresentar a trajetória completa de execução do projeto.
+
+\section{Resultados Parciais ou Resultados Obtidos}
+\label{sec:resultados}
+
+Apresentar os resultados decorrentes das atividades desenvolvidas, distinguindo claramente descrição de resultados e sua interpretação, conforme boas práticas de escrita científica \cite{day2012scientific}.
+
+No relatório parcial:
+\begin{itemize}
+    \item resultados preliminares;
+    \item dificuldades encontradas;
+    \item ajustes metodológicos realizados;
+    \item encaminhamentos previstos.
+\end{itemize}
+
+No relatório final:
+\begin{itemize}
+    \item resultados consolidados;
+    \item análises quantitativas e qualitativas;
+    \item discussão crítica sobre o alcance dos objetivos.
+\end{itemize}
+
+\section{Execução do Plano de Trabalho}
+\label{sec:execucao}
+
+Analisar a execução do projeto em relação ao planejamento inicial.
+
+Conforme orientações institucionais para relatórios de pesquisa \cite{fapesp2023relatorios}, é fundamental explicitar a aderência ao plano originalmente aprovado e justificar eventuais alterações.
+
+Devem ser abordados:
+\begin{itemize}
+    \item cumprimento das etapas previstas;
+    \item justificativas para eventuais atrasos ou modificações;
+    \item redirecionamentos metodológicos;
+    \item impacto de fatores externos (infraestrutura, dados, prazos institucionais).
+\end{itemize}
+
+Esta seção deve demonstrar capacidade de análise crítica e coerência entre planejamento e execução.
+
+\section{Produção Técnica e Formação Acadêmica}
+\label{sec:producao}
+
+Listar as produções e atividades acadêmicas vinculadas ao projeto, evidenciando o desenvolvimento formativo do(a) aluno(a), aspecto valorizado em programas de Iniciação Científica \cite{fapesp2023relatorios}.
+
+\subsection*{Produção Científica}
+\begin{itemize}
+    \item artigos submetidos ou aceitos;
+    \item resumos publicados em anais;
+    \item relatórios técnicos;
+    \item repositórios públicos de código.
+\end{itemize}
+
+\subsection*{Participação em Eventos Acadêmicos}
+\begin{itemize}
+    \item congressos, simpósios ou workshops;
+    \item apresentações orais ou pôsteres;
+    \item seminários internos relacionados ao projeto.
+\end{itemize}
+
+\subsection*{Atividades Formativas Associadas ao Projeto}
+\begin{itemize}
+    \item cursos técnicos;
+    \item disciplinas cursadas com relação direta ao tema;
+    \item treinamentos específicos realizados.
+\end{itemize}
+
+\section{Considerações Finais}
+\label{sec:conclusao}
+
+No relatório parcial, indicar os próximos passos previstos e as perspectivas para a continuidade do projeto.
+
+No relatório final, apresentar uma síntese das principais contribuições do trabalho, avaliando o cumprimento dos objetivos e destacando possíveis desdobramentos futuros.
+
+Uma conclusão eficaz deve retomar os objetivos propostos e demonstrar de forma clara o que foi alcançado, mantendo consistência lógica com o restante do relatório \cite{day2012scientific}.
+
+
+%% Referências
+\addcontentsline{toc}{section}{Referências}
+\bibliography{aims}
+
+\end{document}

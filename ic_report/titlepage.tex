@@ -1,0 +1,91 @@
+\begin{titlepage}
+\begin{center}
+\begin{tikzpicture}[overlay,remember picture,font=\sffamily\bfseries]
+
+% Decoracao superior direita (arco principal + referencia x0)
+\draw[ultra thick,aimsBlue,name path=big arc] ([xshift=-2mm]current page.north) arc(150:285:11)
+ coordinate[pos=0.225] (x0);
+
+\begin{scope}
+ % Recorte para limitar a decoracao ao canto superior direito
+ \clip ([xshift=-2mm]current page.north) arc(150:285:11) -- (current page.north east);
+
+ % Circulos de fundo
+ \fill[feecPurple!10] ([xshift=4.55cm]x0) circle (4.55);
+ \fill[feecGreen!25]  ([xshift=3.40cm]x0) circle (3.40);
+ \fill[aimsYellow!40] ([xshift=2.25cm]x0) circle (2.25);
+
+ % Arcos secundarios
+ \draw[ultra thick,aimsBlue] (x0) arc(-90:30:6.5);
+ \draw[ultra thick,aimsBlue] (x0) arc(90:-30:8.75);
+ \draw[very thick,aimsTeal!70,name path=arc1] (x0) arc(90:-90:4.675);
+ \draw[very thick,aimsTeal!60] (x0) arc(90:-90:2.875);
+
+ % Intersecoes geometricas
+ \path[name intersections={of=big arc and arc1,by=x1}];
+ \draw[ultra thick,aimsBlue,name path=arc2] (x1) arc(135:-20:4.75);
+ \draw[very thick,aimsTeal!70] (x1) arc(135:-20:8.75);
+
+ \path[name intersections={of=big arc and arc2,by={aux,x2}}];
+ \draw[very thick,aimsTeal!65] (x2) arc(180:50:2.25);
+\end{scope}
+
+% Texto curvo com nome da instituicao
+\path[
+ decoration={
+   text along path,
+   text color=aimsBlue,
+   raise=-2.8ex,
+   text={|\sffamily\bfseries|Universidade Estadual de Campinas (UNICAMP)},
+   text align=center
+ },
+ decorate
+] ([xshift=-2mm]current page.north) arc(150:245:11);
+
+% Curvas inferiores decorativas
+\draw[feecPurple, line width=10pt, opacity=0.25]
+([xshift=3cm]current page.south) to[out=100, in=-30]
+([yshift=-9.5cm]current page.west);
+
+\draw[feecGreen, line width=6pt, opacity=0.4]
+([xshift=2.5cm]current page.south) to[out=100, in=-30]
+([yshift=-9cm]current page.west);
+
+% Bloco Identificacao
+
+% Ajuste: "PIBIC CNPq" pode ser "PICV" ou "PIBITI"
+\node at ([yshift=3cm, xshift=-5cm] current page.center) [align=left] {
+{\color{feecNavy}\LARGE \bfseries Relatório Parcial}\\[0.5cm]  % Ajuste se for Relatório Final
+{\color{feecNavy}\LARGE \bfseries PIBIC CNPq}\\[0.5cm] % Ajuste se for PICV, PIBITI ou FAPESP
+{\color{feecNavy}\LARGE \bfseries Quota YYYY/YYYY}\\[0.5cm] % Se for FAPESP indicar Iniciação Científica
+};
+
+% Título do projeto
+\node at ([yshift=-3.5cm, xshift=0cm] current page.center) [align=center] {
+{\color{feecDarkBlue}\Large Título do Projeto}\
+};
+
+% Aluno e curso
+\node at ([yshift=-6.5cm, xshift=0cm] current page.center) [align=center] {
+{\color{black}\large Nome do(a) Aluno(a)}\\
+{\color{black}\large Nome do Curso}\\
+};
+
+% Mês e ano do relatório
+\node at ([yshift=1.5cm, xshift=-3cm] current page.south east) [align=right] {
+{\color{black!70}\large Mês, YYYY}
+};
+
+% Logos institucionais
+\node[anchor=north west] at ([xshift=2cm, yshift=28.5cm]current page.south west)
+{\includegraphics[height=3cm]{fig/logo-unicamp.png}};
+
+\node[anchor=south west] at ([xshift=1.5cm, yshift=1.2cm]current page.south west)
+{\includegraphics[width=3.8cm]{fig/feec.png}};
+
+\node[anchor=south west] at ([xshift=6.5cm, yshift=0.6cm]current page.south west)
+{\includegraphics[height=2.5cm]{fig/aims-logo-fundo-branco.png}};
+
+\end{tikzpicture}
+\end{center}
+\end{titlepage}
